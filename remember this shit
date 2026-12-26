@@ -1,0 +1,7 @@
+ if "what is the sum of" in user_input.lower():
+         numbers = [float(n) for n in re.findall(r"-?\d+(?:\.\d+)?", user_input)]
+
+            if numbers:
+            print(f"Bot: The sum is {sum(numbers):g}")
+        else:
+            print("Bot: Which numbers should I add?")
